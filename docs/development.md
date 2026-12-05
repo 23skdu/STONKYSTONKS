@@ -2,8 +2,8 @@
 
 ## Requirements
 
-* Python **3.12 - 3.13** (3.13 is what the container and CI use; TensorFlow does
-  not ship wheels for 3.14+ yet)
+* Python **3.12 - 3.13** (the container pins the latest 3.13 patch, currently
+  3.13.18; TensorFlow does not ship wheels for 3.14+ yet)
 * `make` (optional, but every workflow below has a target)
 * Docker (optional, for the image and the in-container test stage)
 

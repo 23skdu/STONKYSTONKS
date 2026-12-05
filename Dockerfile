@@ -15,7 +15,7 @@
 #   * non-root user, no extra OS packages, no secrets, read-only friendly
 #   * test target re-runs the unit tests so an image cannot ship untested
 
-ARG PYTHON_VERSION=3.13.13
+ARG PYTHON_VERSION=3.13.18
 ARG DEBIAN_SUITE=bookworm
 
 # --- builder: resolve and install the pinned dependencies into a venv --------
@@ -59,7 +59,7 @@ LABEL org.opencontainers.image.title="STONKYSTONKS" \
       org.opencontainers.image.authors="23skdu@users.noreply.github.com" \
       org.opencontainers.image.source="https://github.com/23skdu/STONKYSTONKS" \
       org.opencontainers.image.licenses="Unlicense" \
-      org.opencontainers.image.base.name="docker.io/library/python:3.13.13-slim-bookworm"
+      org.opencontainers.image.base.name="docker.io/library/python:3.13.18-slim-bookworm"
 
 ENV PATH="/opt/venv/bin:$PATH" \
     PYTHONUNBUFFERED=1 \

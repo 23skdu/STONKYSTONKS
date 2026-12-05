@@ -41,14 +41,14 @@ with `--cap-drop=ALL --read-only --tmpfs /tmp`.
 ## Image stages
 
 ```
-builder  -> python:3.13.13-slim-bookworm, venv with the pinned requirements
+builder  -> python:3.13.18-slim-bookworm, venv with the pinned requirements
 test     -> builder + ruff/bandit/tests: build fails if lint, scans or tests fail
 runtime  -> slim base + /opt/venv + scripts/ only, running as uid 10001
 ```
 
 ## DevSecOps posture
 
-* **Pinned inputs** - base image (`python:3.13.13-slim-bookworm`) and every
+* **Pinned inputs** - base image (`python:3.13.18-slim-bookworm`) and every
   Python dependency (`==` in `requirements.txt`); Dependabot bumps them weekly.
 * **Reproducible, cacheable build** - BuildKit pip cache mounts and a
   `requirements*.txt`-first layer order; no `apt upgrade`, no extra OS packages,
